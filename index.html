@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Portfólio Alexander Bulcão</title>
+	<link rel="stylesheet" type="text/css" href="estilos/estilos_pagina_principal.css">
+</head>
+
+<body>
+	<h1>Portfólio</h1>
+
+	<h2>Quem sou eu?</h2>
+
+<div class="container">
+
+  <img src="imagens/perfil.png">
+  <img src="imagens/experiencia.png"
+
+</div> 
+
+<h3>Atelier Obsessão</h3>
+	<div class="branding">
+
+	<img src="imagens/b_adesivo.jpg">
+	<img src="imagens/b_caixa.jpg">
+	<img src="imagens/b_cartao.jpg">
+	<img src="imagens/b_placa.jpg">
+	<img src="imagens/b_sacola.jpg">
+	<img src="imagens/b_etiqueta.jpg">
+
+	</div>
+
+<h3>Social Midia</h3>
+		
+		<img src="imagens/livro_site.png">
+		<img src="imagens/livro_post.png">
+		<img src="imagens/evento_cartaz.png">
+		<img src="imagens/evento_post.png">
+		<img src="imagens/evento_site.png">
+		<img src="imagens/ama_cartaz.jpg">
+		<img src="imagens/ama_post.jpg">
+		<img src="imagens/ama_site.jpg">
+
+
+<h3>Concept arts Comics</h3>
+
+	<div class="concept">
+
+		<img src="imagens/arte1.jpg">
+		<img src="imagens/arte2.jpg">
+		<img src="imagens/arte3.jpg">
+
+	</div>
+
+<h3>Caos Carioca</h3>
+
+	<div class="capa">
+
+		<img src="imagens/capa.jpg">
+		<img src="imagens/tabuleiro.jpg">
+		
+	</div>
+
+	<div class="passaportes">
+		
+		<img src="imagens/passaporte_yumei.png">
+		<img src="imagens/passaporte_brian.png">
+		<img src="imagens/passaporte_amelie.png">
+		<img src="imagens/passaporte_carlos.png">
+		<img src="imagens/passaporte_caiama.png">
+		<img src="imagens/passaporte_maciej.png">
+
+	</div>
+
+<h3>Concept arts Darkstrider</h3>
+
+<div class="concepts">
+
+		<img src="imagens/concept1.jpg">
+		<img src="imagens/concept4.jpg">
+		<img src="imagens/concept3.jpg">
+		<img src="imagens/concept2.jpg">
+
+	</div>
+
+<h3>Memórias da alma</h3>
+
+	<div class="site">
+
+		<img src="imagens/todos.jpg">
+	
+	</div>
+
+	<a href="wiki/wiki.html"><h4>Clique aqui para saber mais</h4></a>	
+
+<div id="modal" class="modal">
+	<span class="fechar">&times;</span>
+	<img class="modal-img" id="imgExpandida">
+</div>
+
+<script>
+	const modal = document.getElementById("modal");
+	const modalImg = document.getElementById("imgExpandida");
+	const fechar = document.querySelector(".fechar");
+
+	const imagens = document.querySelectorAll("img");
+
+	imagens.forEach(img => {
+		img.addEventListener("click", function() {
+
+			modal.style.display = "flex";
+
+			modalImg.src = this.src;
+		});
+	});
+
+	fechar.addEventListener("click", () => {
+		modal.style.display = "none";
+	});
+
+	modal.addEventListener("click", (e) => {
+
+		if (e.target === modal) {
+			modal.style.display = "none";
+		}
+	});
+
+	document.addEventListener("keydown", (e) => {
+
+		if (e.key === "Escape") {
+			modal.style.display = "none";
+		}
+	});
+</script>
+
+</body>
+</html>
